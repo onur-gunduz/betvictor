@@ -1,0 +1,9 @@
+spring:
+  kafka:
+    topic: words.processed
+    bootstrap-servers: localhost:29092
+    producer:
+      retries: 5
+
+hipsum:
+  url: https://hipsum.co/api/?type=hipster-centric&paras=1
